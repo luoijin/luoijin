@@ -35,7 +35,6 @@ An engineer building robust full-stack applications, intelligent agent systems, 
   <img src="https://img.shields.io/badge/Kotlin-181717?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />
   <img src="https://img.shields.io/badge/Rust-181717?style=for-the-badge&logo=rust&logoColor=DEA584" alt="Rust" />
   <img src="https://img.shields.io/badge/PHP-181717?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP" />
-  <img src="https://img.shields.io/badge/LLM-181717?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="LLM" />
 </p>
 
 ### GitHub Stats
